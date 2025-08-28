@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Gernes</title>
+</head>
+
+<body style="background-color: #1b1b1b">
+    <header>
+        <i id="closeSidebar" class="fa-solid fa-xmark"></i>
+        <div id="sidebar">
+            <div class="logo"><a href="index.html">Artistmia</a></div>
+            <div class="genres"><a href="gernes.html">Genres</a></div>
+            <div class="random"><a href="painting1.html">Artwork at random</a></div>
+            <div class="promote"><a href="member.html">Become a memeber</a></div>
+        </div>
+        <nav>
+            <div class="logo"><a href="index.html">Artistmia</a></div>
+            <div class="search">
+                <form action="" class="custom">
+                    <input type="search" name="" id="" placeholder="Search...">
+                    <i class="fa fa-magnifying-glass"></i>
+                </form>
+            </div>
+            <div class="menu">
+                <div class="explore" id="toggleSidebar"><span class="text-pop-up-top">Explore</span></div>
+                <div class="login"><a href="login.html" class="text-pop-up-top">Log In</a></div>
+            </div>
+        </nav>
+    </header>
+    <main class="login_main"
+        style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg/960px-Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg');">
+        <h2>Help out our community by becoming a member</h2>
+        <h3>By doing so, you will be able to</h3>
+        <ul class="cred">
+            <ul>Pro
+                <li>Add, modify and upgrade artworks 😎</li>
+                <li>Customize themes and create components ✨</li>
+                <li>Make changes to individual pages 🚧</li>
+            </ul>
+            <ul>Basic
+                <li>Save and collect your favorite art 📌</li>
+                <li>Submit your own paintings 🎨</li>
+                <li>Join artist discussions 💬</li>
+                <li>Get notified when new art drops 📬</li>
+            </ul>
+        </ul>
+        <h3 class="page_login start">Start your art journey with us</h3>
+        <form action="" class="form-container member">
+            <div class="wrapper">
+
+                <div class="email">
+                    <input type="email" name="" id="" class="form-input" placeholder="Enter your email here">
+                </div>
+
+                <div class="account">
+                    <div>
+                        <label for="username">Username</label>
+                        <input type="text" id="username" class="form-input">
+                    </div>
+                    <div class="right">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" class="form-input">
+                    </div>
+                </div>
+
+                <label for="select">Your role</label>
+                <div class="options">
+                    <div class="checkbox">
+                        <input type="checkbox" id="design"><label for="design">Design</label>
+                    </div><br>
+                    <div class="checkbox">
+                        <input type="checkbox" id="UI"><label for="UI">UI / UX</label>
+                    </div><br>
+                    <div class="checkbox">
+                        <input type="checkbox" id="layout"><label for="layout">Layout</label>
+                    </div><br>
+                    <div class="checkbox">
+                        <input type="checkbox" id="artwork"><label for="artwork">Artwork</label>
+                    </div><br>
+                </div>
+
+                <textarea name="" id="aboutSelf" placeholder="Short description of yourself" rows="5"></textarea>
+
+                <input type="submit" class="button" id="member" value="Sign Up">
+            </div>
+        </form>
+    </main>
+    <footer>
+        <h2 class="logo">Artistmia</h2>
+        <div>
+            <div>
+                <p><a href="#">About us</a></p>
+                <ul>Contact
+                    <li>Email </i><a href="#">example@gmail.com</a></li>
+                    <li>Phone </i><a href="#">(+99) 0123 456 789</a></li>
+                </ul>
+            </div>
+            <div>
+                <p><a href="#">About us</a></p>
+                <ul>Contact
+                    <li>Email </i><a href="#">example@gmail.com</a></li>
+                    <li>Phone </i><a href="#">(+99) 0123 456 789</a></li>
+                </ul>
+            </div>
+            <div class="brands">
+                <p>Connect with us on</p>
+                <p><i class="fa-brands fa-github"></i><i class="fa-brands fa-facebook"></i><i
+                        class="fa-brands fa-instagram"></i><i class="fa-brands fa-discord"></i></p>
+            </div>
+        </div>
+        <span>&copy;copyright 2025</span>
+    </footer>
+    <script src="script.js"></script>
+</body>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Log In</title>
+</head>
+
+<body style="background-color: gray">
+    <header>
+        <i id="closeSidebar" class="fa-solid fa-xmark"></i>
+        <div id="sidebar">
+            <div class="logo"><a href="index.html">Artistmia</a></div>
+            <div class="genres"><a href="gernes.html">Genres</a></div>
+            <div class="random"><a href="painting1.html">Artwork at random</a></div>
+            <div class="promote"><a href="member.html">Become a memeber</a></div>
+        </div>
+        <nav>
+            <div class="logo"><a href="index.html">Artistmia</a></div>
+            <div class="search">
+                <form action="" class="custom">
+                    <input type="search" name="" id="" placeholder="Search...">
+                    <i class="fa fa-magnifying-glass"></i>
+                </form>
+            </div>
+            <div class="menu">
+                <div class="explore" id="toggleSidebar"><span class="text-pop-up-top">Explore</span></div>
+                <div class="login"><a href="login.html" class="text-pop-up-top">Log In</a></div>
+            </div>
+        </nav>
+    </header>
+    <main class="login_main">
+        <h3 class="page_login" style="margin-top: 0;">Log In to Artistmia</h3>
+        <form action="" class="form-container">
+            <div class="wrapper">
+                <div class="">
+                    <label for="name">Username</label>
+                    <input type="text" class="form-input" placeholder="Enter your name" id="name">
+                </div>
+                <div class="">
+                    <label for="password">Password</label>
+                    <input type="password" class="form-input" placeholder="Enter your password" id="password">
+                </div>
+                
+                <div class="remember">
+                    <input type="checkbox" id="rbm">
+                    <label for="rbm">Remember me</label>
+                </div>
+                
+                <input type="submit" value="Log in" class="button">
+            </div>
+        </form>
+    </main>
+    <footer>
+        <h2 class="logo">Artistmia</h2>
+        <div>
+            <div>
+                <p><a href="#">About us</a></p>
+                <ul>Contact
+                    <li>Email </i><a href="#">example@gmail.com</a></li>
+                    <li>Phone </i><a href="#">(+99) 0123 456 789</a></li>
+                </ul>
+            </div>
+            <div>
+                <p><a href="#">About us</a></p>
+                <ul>Contact
+                    <li>Email </i><a href="#">example@gmail.com</a></li>
+                    <li>Phone </i><a href="#">(+99) 0123 456 789</a></li>
+                </ul>
+            </div>
+            <div class="brands">
+                <p>Connect with us on</p>
+                <p><i class="fa-brands fa-github"></i><i class="fa-brands fa-facebook"></i><i class="fa-brands fa-instagram"></i><i class="fa-brands fa-discord"></i></p>
+            </div>
+        </div>
+        <span>&copy;copyright 2025</span>
+    </footer>
+    <script src="script.js"></script>
+</body>
